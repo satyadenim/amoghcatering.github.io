@@ -78,7 +78,7 @@ export const AboutPage: React.FC = () => {
           {
             icon: Sparkles,
             title: 'Graceful Presentation',
-            desc: 'Hammered silver kansa styling, botanical lilac linen accents, live food theatre, and effortless buffet flow tailored to each venue.',
+            desc: 'Antique gold accents, velvet wine & light lilac linen styling, live food theatre, and effortless buffet flow tailored to each venue.',
           },
         ].map((item) => (
           <div key={item.title} className="royal-surface rounded-3xl p-6">

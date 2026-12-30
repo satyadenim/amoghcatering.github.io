@@ -113,15 +113,15 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
             const active = idx < activeBars;
             const ratio = idx / (TOTAL_BARS - 1);
             const barHeight = 28 + ratio * 72;
-            const barColor = ratio > 0.72 ? '#1A4D46' : ratio > 0.36 ? '#7E64AB' : '#B9A3DC';
+            const barColor = ratio > 0.72 ? '#722F37' : ratio > 0.36 ? '#C48A32' : '#D4AF37';
             return (
               <div
                 key={idx}
                 className="flex-1 rounded-full transition-all duration-200"
                 style={{
                   height: `${barHeight}%`,
-                  backgroundColor: active ? barColor : 'rgba(126, 100, 171, 0.16)',
-                  boxShadow: active ? `0 0 10px ${barColor}45` : 'none',
+                  backgroundColor: active ? barColor : 'rgba(114, 47, 55, 0.14)',
+                  boxShadow: active ? `0 0 10px ${barColor}52` : 'none',
                 }}
               />
             );
@@ -133,7 +133,7 @@ export const GuestVolumeMeter: React.FC<GuestVolumeMeterProps> = ({
       <div className="relative mt-4">
         <div className="h-2 w-full overflow-hidden rounded-full bg-ivory/10">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-[#B9A3DC] via-[#7E64AB] to-[#1A4D46] transition-all duration-150"
+            className="h-full rounded-full bg-gradient-to-r from-[#D4AF37] via-[#B86A36] to-[#722F37] transition-all duration-150"
             style={{ width: `${Math.max(2, pct * 100)}%` }}
           />
         </div>

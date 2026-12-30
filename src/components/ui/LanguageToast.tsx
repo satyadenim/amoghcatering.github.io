@@ -30,13 +30,13 @@ export const LanguageToast: React.FC = () => {
     <AnimatePresence>
       {visible && !dismissed && (
         <motion.aside
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: -12 }}
           animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 16 }}
-          transition={{ duration: 0.25, ease: 'easeOut' }}
+          exit={{ opacity: 0, y: -10 }}
+          transition={{ duration: 0.22, ease: 'easeOut' }}
           role="dialog"
           aria-label="Choose your reading language"
-          className="royal-surface fixed bottom-4 left-4 z-50 w-[calc(100%-5.5rem)] max-w-md rounded-2xl px-3.5 py-2.5 shadow-royal sm:bottom-5 sm:left-5 sm:w-auto sm:max-w-none sm:rounded-full sm:px-4 sm:py-2"
+          className="royal-surface fixed right-4 top-[88px] z-30 max-w-[calc(100%-2rem)] rounded-2xl px-3.5 py-2 shadow-royal sm:right-6 sm:w-auto sm:rounded-full sm:px-4 sm:py-1.5"
         >
           <div className="flex flex-wrap items-center justify-center gap-2 sm:flex-nowrap sm:gap-2.5">
             <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-gold-light">

@@ -1,12 +1,12 @@
 export const themeTokens = {
   colors: {
-    botanicalNight: '#10201E',
-    deepTeal: '#1A4D46',
-    lightLilac: '#C8B4E6',
-    softPearlLilac: '#F6F2FB',
-    lavenderMist: '#EDE6F6',
-    roseChampagne: '#B87B6C',
-    forestInk: '#162624',
+    obsidian: '#141414',
+    gold: '#D4AF37',
+    wine: '#722F37',
+    lightLilacBase: '#F4EDFB',
+    lavenderMist: '#EBE2F6',
+    saffronAmber: '#C78A32',
+    ink: '#141414',
   },
   fonts: {
     heading: '"Fraunces", Georgia, serif',

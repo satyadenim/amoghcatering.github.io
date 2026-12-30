@@ -32,14 +32,14 @@ export const OrnamentalHeading: React.FC<OrnamentalHeadingProps> = ({
           className={cn(
             'mb-3 inline-flex items-center gap-2.5 rounded-full border px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em]',
             light
-              ? 'border-gold/40 bg-white/10 text-gold-light dark:border-maroon/25 dark:bg-maroon/10 dark:text-maroon'
-              : 'border-gold-muted/30 bg-ivory-warm/80 text-gold-dim dark:border-gold/30 dark:bg-maroon/35 dark:text-gold-light'
+              ? 'border-gold/55 bg-white/10 text-gold-light dark:border-maroon/30 dark:bg-maroon/10 dark:text-maroon'
+              : 'border-gold/55 bg-white/75 text-maroon dark:border-gold/35 dark:bg-maroon/35 dark:text-gold-light'
           )}
         >
           <span
             className={cn(
               'h-1.5 w-1.5 rounded-full',
-              light ? 'bg-gold-light dark:bg-maroon' : 'bg-maroon dark:bg-gold'
+              light ? 'bg-gold-light dark:bg-maroon' : 'bg-gold dark:bg-gold'
             )}
             aria-hidden="true"
           />

@@ -5,44 +5,44 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Botanical Emerald-Night (used in dark mode & deep surfaces)
+        // Obsidian Charcoal (#141414)
         charcoal: {
-          DEFAULT: '#10201E',
-          deep: '#0B1715',
-          soft: '#172C29',
-          card: '#142724',
-          border: '#274540',
+          DEFAULT: '#141414',
+          deep: '#0E0D0F',
+          soft: '#1D1A1E',
+          card: '#19161A',
+          border: '#32282C',
         },
-        // Primary complement: Deep Botanical Emerald Teal
+        // Velvet Wine / Burgundy (#722F37)
         maroon: {
-          DEFAULT: '#1A4D46',
-          deep: '#113530',
-          rich: '#24635A',
-          soft: '#337B70',
+          DEFAULT: '#722F37',
+          deep: '#4D1D23',
+          rich: '#8A3B45',
+          soft: '#A24B56',
         },
-        // Signature Lilac / Wisteria accent family
+        // Antique Metallic Gold (#D4AF37)
         gold: {
-          DEFAULT: '#C8B4E6',
-          light: '#DDD0F2',
-          muted: '#7E64AB',
-          dim: '#5D448A',
+          DEFAULT: '#D4AF37',
+          light: '#EDD47F',
+          muted: '#A38123',
+          dim: '#7A5E12',
         },
-        // Warm Rose-Champagne culinary micro-accent
+        // Warm Spiced Amber accent
         saffron: {
-          DEFAULT: '#B87B6C',
-          warm: '#D49E90',
-          deep: '#94584A',
+          DEFAULT: '#C78A32',
+          warm: '#E4AF5A',
+          deep: '#946119',
         },
-        // Soft Pearl Lilac neutrals
+        // Light Lilac Base Neutrals
         ivory: {
-          DEFAULT: '#F8F5FC',
-          warm: '#EEE8F7',
-          muted: '#CFC6DD',
+          DEFAULT: '#F5EFFB',
+          warm: '#EBE2F6',
+          muted: '#D5CAE2',
         },
         // High-contrast ink tokens
         ink: {
-          DEFAULT: '#162624',
-          muted: '#524962',
+          DEFAULT: '#141414',
+          muted: '#4B4154',
         },
       },
       fontFamily: {
@@ -51,21 +51,21 @@ export default {
         sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', '"Noto Sans Telugu"', 'system-ui', '-apple-system', 'sans-serif'],
       },
       boxShadow: {
-        royal: '0 22px 54px -20px rgba(20, 52, 47, 0.22), 0 0 0 1px rgba(140, 114, 184, 0.2)',
-        gold: '0 12px 30px -10px rgba(26, 77, 70, 0.34)',
-        ivory: '0 18px 46px -22px rgba(22, 38, 36, 0.16)',
+        royal: '0 24px 58px -20px rgba(20, 20, 20, 0.28), 0 0 0 1px rgba(212, 175, 55, 0.28)',
+        gold: '0 12px 30px -10px rgba(114, 47, 55, 0.36), 0 0 0 1px rgba(212, 175, 55, 0.28)',
+        ivory: '0 18px 44px -22px rgba(20, 20, 20, 0.2)',
       },
       backgroundImage: {
         'royal-radial':
-          'radial-gradient(ellipse at 72% 18%, rgba(200, 180, 230, 0.42) 0%, rgba(238, 232, 247, 0.96) 52%, #F6F2FB 100%)',
+          'radial-gradient(ellipse at 25% 30%, rgba(212, 175, 55, 0.16) 0%, transparent 52%), radial-gradient(ellipse at 78% 18%, rgba(114, 47, 55, 0.08) 0%, transparent 48%), linear-gradient(158deg, #FAF6FE 0%, #EFE6F9 52%, #E8DCF5 100%)',
         'gold-sheen':
-          'linear-gradient(120deg, #6C5296 0%, #9E83CB 32%, #E1D6F3 52%, #9E83CB 72%, #1A4D46 100%)',
+          'linear-gradient(120deg, #9A781F 0%, #D4AF37 35%, #F5E199 52%, #D4AF37 70%, #722F37 100%)',
       },
       animation: {
         'float-slow': 'floatSlow 7s ease-in-out infinite',
         'spin-ultra-slow': 'spin 68s linear infinite',
         'spin-thali': 'spin 48s linear infinite',
-        'logo-shine': 'logoShine 4.8s ease-in-out infinite',
+        'logo-shine': 'logoShine 4.2s ease-in-out infinite',
       },
       keyframes: {
         floatSlow: {
@@ -73,8 +73,8 @@ export default {
           '50%': { transform: 'translateY(-10px)' },
         },
         logoShine: {
-          '0%, 62%': { transform: 'translateX(-125%) skewX(-20deg)' },
-          '100%': { transform: 'translateX(185%) skewX(-20deg)' },
+          '0%, 58%': { transform: 'translateX(-130%) skewX(-22deg)' },
+          '100%': { transform: 'translateX(190%) skewX(-22deg)' },
         },
       },
     },

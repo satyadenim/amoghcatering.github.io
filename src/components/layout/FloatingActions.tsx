@@ -33,7 +33,7 @@ export const FloatingActions: React.FC = () => {
         type="button"
         onClick={handleQuickWhatsApp}
         aria-label="Chat on WhatsApp for catering enquiries"
-        className="flex h-13 w-13 items-center justify-center rounded-full border border-gold/55 bg-[#1B6E52] p-3.5 text-white shadow-royal transition hover:scale-105 hover:bg-[#238564] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+        className="flex h-13 w-13 items-center justify-center rounded-full border border-gold/65 bg-[#1B6E43] p-3.5 text-white shadow-royal transition hover:scale-105 hover:bg-[#228552] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
       >
         <MessageCircle className="h-6 w-6" />
       </button>

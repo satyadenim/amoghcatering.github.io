@@ -28,7 +28,7 @@ export const DishCard: React.FC<DishCardProps> = ({
   const perPersonExample = formatPerPersonExample(dish);
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-gold-muted/20 bg-charcoal-card/95 shadow-[0_14px_34px_-22px_rgba(26,77,70,0.2)] transition-all duration-300 hover:-translate-y-1 hover:border-maroon/40 hover:shadow-royal">
+    <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-gold/35 bg-charcoal-card/95 shadow-[0_14px_34px_-22px_rgba(20,20,20,0.22)] transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-royal">
       <button
         type="button"
         onClick={() => onOpenDetail(dish)}
@@ -45,7 +45,7 @@ export const DishCard: React.FC<DishCardProps> = ({
           <DietaryBadge dietary={dish.dietary} jainOptionAvailable={dish.jainOptionAvailable} compact />
         </div>
         {dish.spiceLevel && (
-          <div className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full border border-saffron/35 bg-charcoal/80 px-2.5 py-0.5 text-[11px] font-medium text-saffron-warm backdrop-blur-sm">
+          <div className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full border border-saffron/40 bg-charcoal/85 px-2.5 py-0.5 text-[11px] font-medium text-saffron-warm backdrop-blur-sm">
             <Flame className="h-3 w-3" />
             {dish.spiceLevel}
           </div>
@@ -72,7 +72,7 @@ export const DishCard: React.FC<DishCardProps> = ({
         </p>
 
         {/* Per-person Kg/g example + guest estimate */}
-        <div className="mt-3 space-y-1 rounded-2xl border border-gold-muted/20 bg-charcoal-soft/55 px-3 py-2 text-xs">
+        <div className="mt-3 space-y-1 rounded-2xl border border-gold/25 bg-charcoal-soft/55 px-3 py-2 text-xs">
           <p className="inline-flex items-center gap-1.5 text-ivory-muted/85">
             <Scale className="h-3.5 w-3.5 shrink-0 text-gold" />
             <span>
@@ -87,7 +87,7 @@ export const DishCard: React.FC<DishCardProps> = ({
           )}
         </div>
 
-        <div className="mt-4 flex items-center justify-between gap-3 border-t border-gold-muted/15 pt-3.5">
+        <div className="mt-4 flex items-center justify-between gap-3 border-t border-gold/20 pt-3.5">
           <div>
             <p className="text-[11px] uppercase tracking-wider text-ivory-muted/55">
               {t.menu.pricingLabel}
@@ -101,7 +101,7 @@ export const DishCard: React.FC<DishCardProps> = ({
             className={cn(
               'inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold tracking-wide transition-all',
               isSelected
-                ? 'border border-gold-muted/50 bg-ivory-warm text-maroon hover:bg-gold/50 dark:border-gold dark:bg-maroon/70 dark:text-gold-light'
+                ? 'border border-gold bg-ivory-warm text-maroon hover:bg-gold/30 dark:border-gold dark:bg-maroon/75 dark:text-gold-light'
                 : 'bg-gold text-charcoal hover:opacity-90'
             )}
           >

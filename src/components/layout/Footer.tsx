@@ -113,7 +113,7 @@ export const Footer: React.FC = () => {
                 <ExternalLink className="h-3 w-3" />
               </a>
             </div>
-            <div className="overflow-hidden rounded-2xl border border-gold-muted/30 bg-charcoal-card shadow-[0_12px_28px_-14px_rgba(26,77,70,0.25)]">
+            <div className="overflow-hidden rounded-2xl border border-gold/40 bg-charcoal-card shadow-[0_12px_28px_-14px_rgba(0,0,0,0.45)]">
               <iframe
                 title={`${businessConfig.brandName} mini location map`}
                 src={businessConfig.googleMap.embedUrl}

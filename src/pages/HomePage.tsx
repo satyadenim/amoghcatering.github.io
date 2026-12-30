@@ -82,7 +82,7 @@ export const HomePage: React.FC = () => {
 
   return (
     <div ref={containerRef} className="-mt-20">
-      {/* Airy Lilac & Botanical Teal Hero with Slow-Spinning Interactive Thali */}
+      {/* Light Lilac Base Hero accented with Obsidian (#141414), Gold (#D4AF37) & Wine (#722F37) */}
       <section className="relative min-h-[100svh] overflow-hidden bg-royal-radial pt-24 pb-16">
         <div className="hero-bg-photo absolute inset-0 opacity-12">
           <SmartImage
@@ -91,11 +91,11 @@ export const HomePage: React.FC = () => {
             aria-hidden="true"
             className="h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#f7f3fc]/85 via-[#f3ecfa]/75 to-[#f6f2fb] dark:from-[#0b1715]/90 dark:via-[#10201e]/80 dark:to-[#10201e]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#faf6fe]/86 via-[#f2e9fa]/74 to-[#f4edfb] dark:from-[#0e0d0f]/90 dark:via-[#141414]/82 dark:to-[#141414]" />
         </div>
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:pt-8">
-          {/* Interactive Thali on LEFT for unmistakable visual contrast with reference */}
+          {/* Interactive Thali on LEFT */}
           <div className="relative order-2 flex items-center justify-center lg:order-1 lg:col-span-6">
             <SpinningThaliShowcase />
           </div>
@@ -103,7 +103,7 @@ export const HomePage: React.FC = () => {
           <div className="order-1 lg:order-2 lg:col-span-6">
             <div className="hero-reveal mb-5 flex items-center gap-4">
               <ShinyLogo3D size="md" />
-              <p className="inline-flex items-center gap-2 rounded-full border border-gold-muted/35 bg-white/75 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-dim backdrop-blur-sm dark:bg-charcoal-deep/70 dark:text-gold-light">
+              <p className="inline-flex items-center gap-2 rounded-full border border-gold/65 bg-white/80 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-maroon shadow-[0_6px_16px_-10px_rgba(20,20,20,0.2)] backdrop-blur-sm dark:bg-charcoal-deep/75 dark:text-gold-light">
                 {t.hero.eyebrow}
               </p>
             </div>
@@ -117,7 +117,7 @@ export const HomePage: React.FC = () => {
             <div className="hero-reveal mt-8 flex flex-wrap items-center gap-3.5">
               <Link to="/menu" className="btn-royal-gold">
                 {t.hero.primaryCta}
-                <ArrowRight className="h-4 w-4" />
+                <ArrowRight className="h-4 w-4 text-[#EDD47F] dark:text-charcoal" />
               </Link>
               <Link to="/builder" className="btn-royal-outline">
                 <Sparkles className="h-4 w-4 text-gold-dim dark:text-gold" />
@@ -126,15 +126,15 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="hero-reveal mt-10 grid max-w-lg grid-cols-3 gap-3 text-left">
-              <div className="rounded-2xl border border-gold-muted/20 bg-white/70 px-4 py-3.5 backdrop-blur-sm dark:bg-charcoal-card/70">
+              <div className="rounded-2xl border border-gold/45 bg-white/80 px-4 py-3.5 shadow-[0_12px_26px_-18px_rgba(20,20,20,0.25)] backdrop-blur-sm dark:bg-charcoal-card/75">
                 <p className="font-display text-2xl font-semibold text-gold-light">{dishes.length}</p>
                 <p className="mt-0.5 text-[11px] text-ivory-muted/75">{t.hero.stat1Label}</p>
               </div>
-              <div className="rounded-2xl border border-gold-muted/20 bg-white/70 px-4 py-3.5 backdrop-blur-sm dark:bg-charcoal-card/70">
+              <div className="rounded-2xl border border-gold/45 bg-white/80 px-4 py-3.5 shadow-[0_12px_26px_-18px_rgba(20,20,20,0.25)] backdrop-blur-sm dark:bg-charcoal-card/75">
                 <p className="font-display text-2xl font-semibold text-gold-light">6</p>
                 <p className="mt-0.5 text-[11px] text-ivory-muted/75">{t.hero.stat2Label}</p>
               </div>
-              <div className="rounded-2xl border border-gold-muted/20 bg-white/70 px-4 py-3.5 backdrop-blur-sm dark:bg-charcoal-card/70">
+              <div className="rounded-2xl border border-gold/45 bg-white/80 px-4 py-3.5 shadow-[0_12px_26px_-18px_rgba(20,20,20,0.25)] backdrop-blur-sm dark:bg-charcoal-card/75">
                 <p className="font-display text-2xl font-semibold text-gold-light">Kg / ₹</p>
                 <p className="mt-0.5 text-[11px] text-ivory-muted/75">{t.hero.stat3Label}</p>
               </div>

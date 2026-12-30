@@ -26,7 +26,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
   const brassMaterial = useMemo(
     () =>
       new THREE.MeshStandardMaterial({
-        color: '#dde2e8',
+        color: '#d4af37',
         metalness: 0.9,
         roughness: 0.22,
       }),
@@ -36,8 +36,8 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
   const copperMaterial = useMemo(
     () =>
       new THREE.MeshStandardMaterial({
-        color: '#c8b4e6',
-        metalness: 0.62,
+        color: '#722f37',
+        metalness: 0.58,
         roughness: 0.26,
       }),
     []
@@ -46,7 +46,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
   const darkRimMaterial = useMemo(
     () =>
       new THREE.MeshStandardMaterial({
-        color: '#6d8480',
+        color: '#292224',
         metalness: 0.85,
         roughness: 0.3,
       }),
@@ -67,18 +67,18 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
   return (
     <Float speed={paused ? 0 : 1.25} rotationIntensity={paused ? 0 : 0.14} floatIntensity={paused ? 0 : 0.28}>
       <group ref={groupRef} position={[0, -0.1, 0]}>
-        {/* Main Hammered Silver Kansa Platter */}
+        {/* Main Antique Gold Platter */}
         <mesh receiveShadow castShadow position={[0, 0, 0]} material={brassMaterial}>
           <cylinderGeometry args={[2.55, 2.38, 0.11, 72]} />
         </mesh>
 
-        {/* Subtle Inner Deep Botanical Teal Enamel Base */}
+        {/* Inner Velvet Wine Enamel Base */}
         <mesh position={[0, 0.058, 0]}>
           <cylinderGeometry args={[2.22, 2.22, 0.015, 64]} />
-          <meshStandardMaterial color="#1a4d46" metalness={0.3} roughness={0.55} />
+          <meshStandardMaterial color="#722f37" metalness={0.35} roughness={0.5} />
         </mesh>
 
-        {/* Raised Ornate Silver Rim */}
+        {/* Raised Ornate Gold & Obsidian Rim */}
         <mesh position={[0, 0.11, 0]} rotation={[Math.PI / 2, 0, 0]} material={brassMaterial}>
           <torusGeometry args={[2.46, 0.085, 20, 72]} />
         </mesh>
@@ -100,7 +100,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
           );
         })}
 
-        {/* Central Lilac-Pearl Biryani Handi */}
+        {/* Central Wine Enamel Biryani Handi */}
         <group position={[0, 0.06, 0]}>
           <mesh castShadow receiveShadow position={[0, 0.3, 0]} material={copperMaterial}>
             <cylinderGeometry args={[0.88, 0.72, 0.56, 48]} />
@@ -118,7 +118,7 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
             <coneGeometry args={[0.14, 0.08, 6]} />
             <meshStandardMaterial color="#2f7058" roughness={0.7} />
           </mesh>
-          {/* Gently Floating Domed Silver Handi Lid */}
+          {/* Gently Floating Domed Gold Handi Lid */}
           <group ref={lidRef as unknown as React.RefObject<THREE.Group>} position={[0, 0.72, 0]}>
             <mesh castShadow position={[0, 0.18, 0]} material={brassMaterial}>
               <sphereGeometry args={[0.84, 48, 20, 0, Math.PI * 2, 0, Math.PI / 2]} />
@@ -170,15 +170,15 @@ function RoyalThaliModel({ paused }: { paused: boolean }) {
           );
         })}
 
-        {/* Floating Soft Lilac Sparkles */}
+        {/* Floating Golden Sparkles */}
         {!paused && (
           <Sparkles
-            count={42}
+            count={46}
             scale={[5.6, 2.8, 5.6]}
-            size={2.6}
-            speed={0.32}
-            opacity={0.72}
-            color="#cbb8e8"
+            size={2.8}
+            speed={0.34}
+            opacity={0.78}
+            color="#d4af37"
             position={[0, 1.15, 0]}
           />
         )}
@@ -241,18 +241,18 @@ export const RoyalThaliScene: React.FC<RoyalThaliSceneProps> = ({ paused = false
           camera={{ position: [0, 3.85, 5.45], fov: 38 }}
           gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
         >
-          <ambientLight intensity={0.62} color="#f3eef9" />
+          <ambientLight intensity={0.56} color="#fff2d6" />
           <spotLight
             position={[4.5, 7.5, 4.5]}
             angle={0.42}
             penumbra={0.65}
-            intensity={2.4}
+            intensity={2.6}
             castShadow
-            color="#ffffff"
+            color="#ffe6a8"
           />
-          <pointLight position={[-4.5, 3, -3]} intensity={1.3} color="#cbb8e8" />
-          <pointLight position={[3, 2, -4]} intensity={1.0} color="#5aa89a" />
-          <directionalLight position={[0, 4, 5]} intensity={0.75} color="#f6f2fb" />
+          <pointLight position={[-4.5, 3, -3]} intensity={1.35} color="#a6404d" />
+          <pointLight position={[3, 2, -4]} intensity={1.0} color="#d4af37" />
+          <directionalLight position={[0, 4, 5]} intensity={0.68} color="#fff7e8" />
 
           <RoyalThaliModel paused={paused || hovered} />
 

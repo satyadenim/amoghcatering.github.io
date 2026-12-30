@@ -15,15 +15,17 @@ interface ThaliHotspot {
   size: number; // % diameter
 }
 
+// Hotspot positions mapped directly to public/images/amogh-thali.webp
 const THALI_HOTSPOTS: ThaliHotspot[] = [
-  { id: 'biryani', name: 'Saffron Dum Biryani', portionHint: '200–250 g / person', x: 50, y: 50, size: 28 },
-  { id: 'paneer-butter-masala', name: 'Paneer Butter Masala', portionHint: '140 g / person', x: 30, y: 31, size: 20 },
-  { id: 'dal-makhani', name: 'Dal Makhani', portionHint: '130 g / person', x: 50, y: 20, size: 20 },
-  { id: 'palak-paneer', name: 'Palak Paneer', portionHint: '140 g / person', x: 70, y: 31, size: 20 },
-  { id: 'gulab-jamun', name: 'Gulab Jamun', portionHint: '80 g / person', x: 22, y: 50, size: 19 },
-  { id: 'raita', name: 'Fresh Raita', portionHint: '80 ml / person', x: 78, y: 50, size: 19 },
-  { id: 'garlic-naan', name: 'Butter Garlic Naan', portionHint: '90 g / person', x: 35, y: 74, size: 24 },
-  { id: 'papad', name: 'Masala Papad & Salad', portionHint: 'Complementary side', x: 63, y: 74, size: 20 },
+  { id: 'steamed-rice', name: 'Steamed Basmati Rice', portionHint: '180–220 g / person', x: 49, y: 50, size: 30 },
+  { id: 'paneer-masala', name: 'Paneer Butter Masala', portionHint: '140 g / person', x: 35, y: 20, size: 22 },
+  { id: 'cucumber-raita', name: 'Cucumber Mint Raita', portionHint: '80 ml / person', x: 61, y: 18, size: 22 },
+  { id: 'garlic-naan', name: 'Butter Garlic Naan', portionHint: '90 g / person', x: 80, y: 34, size: 24 },
+  { id: 'chole-masala', name: 'Punjabi Chole Masala', portionHint: '130 g / person', x: 81, y: 59, size: 23 },
+  { id: 'aloo-gajar-matar', name: 'Aloo Gajar Matar', portionHint: '110 g / person', x: 64, y: 79, size: 23 },
+  { id: 'beans-sabzi', name: 'Spiced Green Beans', portionHint: '100 g / person', x: 36, y: 79, size: 23 },
+  { id: 'matar-paneer', name: 'Matar Paneer Curry', portionHint: '130 g / person', x: 19, y: 62, size: 22 },
+  { id: 'dal-tadka', name: 'Yellow Dal Tadka', portionHint: '130 g / person', x: 18, y: 37, size: 22 },
 ];
 
 interface SpinningThaliShowcaseProps {
@@ -37,7 +39,7 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
   const [hoveredThali, setHoveredThali] = useState(false);
   const [activeDish, setActiveDish] = useState<ThaliHotspot | null>(null);
 
-  const thaliSrc = resolvePublicAsset(businessConfig.customThaliImage || './images/royal-thali.webp');
+  const thaliSrc = resolvePublicAsset(businessConfig.customThaliImage || './images/amogh-thali.webp');
   const isSpinning = !paused && !hoveredThali && !reducedMotion;
 
   return (
@@ -47,15 +49,15 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
         className
       )}
     >
-      {/* Subtle Lilac & Sage Ambient Halo Ring */}
+      {/* Eye-catching Gold (#D4AF37) & Wine (#722F37) Ambient Halo */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-2 rounded-full bg-[radial-gradient(circle,rgba(200,180,230,0.48)_0%,rgba(210,232,226,0.34)_48%,transparent_72%)] blur-2xl"
+        className="pointer-events-none absolute inset-2 rounded-full bg-[radial-gradient(circle,rgba(212,175,55,0.34)_0%,rgba(114,47,55,0.14)_48%,transparent_72%)] blur-2xl"
       />
 
-      {/* Circular Outer Botanical Frame */}
+      {/* Circular Outer Ornate Gold & Wine Frame */}
       <div
-        className="relative aspect-square w-full max-w-[490px] rounded-full border border-gold-muted/25 bg-white/45 p-3 shadow-[0_26px_64px_-28px_rgba(26,77,70,0.28)] backdrop-blur-sm dark:border-gold/30 dark:bg-charcoal-card/45 sm:p-4"
+        className="relative aspect-square w-full max-w-[490px] rounded-full border border-gold/55 bg-white/55 p-3 shadow-[0_28px_64px_-24px_rgba(20,20,20,0.35),0_0_0_1px_rgba(114,47,55,0.12)_inset] backdrop-blur-sm dark:border-gold/45 dark:bg-charcoal-card/55 sm:p-4"
         onMouseEnter={() => setHoveredThali(true)}
         onMouseLeave={() => {
           setHoveredThali(false);
@@ -64,11 +66,11 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
       >
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -inset-2 rounded-full border border-dashed border-maroon/25 dark:border-gold/35 animate-spin-ultra-slow"
+          className="pointer-events-none absolute -inset-2.5 rounded-full border border-dashed border-maroon/40 dark:border-gold/45 animate-spin-ultra-slow"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-1.5 rounded-full border border-gold/45"
+          className="pointer-events-none absolute inset-1.5 rounded-full border border-gold/65"
         />
 
         {/* Slowly Spinning Thali Disc */}
@@ -86,8 +88,8 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
           >
             <img
               src={thaliSrc}
-              alt="Signature Indian Festive Thali by Amogh Caterers featuring Biryani, Paneer Butter Masala, Dal Makhani, Palak Paneer, Gulab Jamun, Raita, and Garlic Naan"
-              className="h-full w-full select-none rounded-full object-contain drop-shadow-[0_24px_42px_rgba(20,52,47,0.34)] transition-all duration-500"
+              alt="Traditional Indian Thali by Amogh Caterers featuring Basmati Rice, Paneer Butter Masala, Cucumber Raita, Butter Garlic Naan, Chole Masala, Dal Tadka, and Seasonal Sabzis"
+              className="h-full w-full select-none rounded-full object-contain drop-shadow-[0_24px_40px_rgba(20,20,20,0.38)] transition-all duration-500"
               draggable={false}
             />
 
@@ -115,7 +117,7 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
                     className={cn(
                       'group absolute -translate-x-1/2 -translate-y-1/2 rounded-full transition-all duration-300 focus-visible:outline-none',
                       isActive
-                        ? 'z-30 scale-[1.32] ring-2 ring-maroon shadow-[0_0_24px_rgba(126,100,171,0.55)]'
+                        ? 'z-30 scale-[1.32] ring-2 ring-gold shadow-[0_0_24px_rgba(212,175,55,0.68)]'
                         : 'z-10 hover:z-30 hover:scale-[1.28]'
                     )}
                   >
@@ -145,16 +147,16 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
         {activeDish ? (
           <Link
             to="/menu"
-            className="royal-glass inline-flex items-center gap-2.5 rounded-full border border-maroon/40 px-4 py-2 text-xs shadow-gold transition hover:border-maroon"
+            className="royal-glass inline-flex items-center gap-2.5 rounded-full border border-gold px-4 py-2 text-xs shadow-gold transition hover:border-maroon"
           >
-            <Sparkles className="h-3.5 w-3.5 text-gold-dim" />
+            <Sparkles className="h-3.5 w-3.5 text-gold-dim dark:text-gold" />
             <span className="font-semibold text-ivory">{activeDish.name}</span>
             <span className="text-saffron-warm">• {activeDish.portionHint}</span>
-            <ArrowRight className="h-3.5 w-3.5 text-gold-dim" />
+            <ArrowRight className="h-3.5 w-3.5 text-gold-dim dark:text-gold" />
           </Link>
         ) : (
           <div className="royal-glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-[11px] text-ivory-muted">
-            <Sparkles className="h-3.5 w-3.5 text-gold-dim" />
+            <Sparkles className="h-3.5 w-3.5 text-gold-dim dark:text-gold" />
             <span>Hover any dish on the Festive Thali to zoom</span>
           </div>
         )}
@@ -164,7 +166,7 @@ export const SpinningThaliShowcase: React.FC<SpinningThaliShowcaseProps> = ({ cl
             type="button"
             onClick={() => setPaused((p) => !p)}
             aria-label={paused ? 'Resume thali rotation' : 'Pause thali rotation'}
-            className="royal-glass inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[11px] font-medium text-gold-light transition hover:border-gold"
+            className="royal-glass inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[11px] font-semibold text-gold-light transition hover:border-maroon"
           >
             {paused ? <Play className="h-3 w-3" /> : <Pause className="h-3 w-3" />}
             {paused ? t.hero.rotate : t.hero.pause}

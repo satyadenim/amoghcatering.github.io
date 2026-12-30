@@ -22,7 +22,7 @@ export const businessConfig = {
   operatingHours: 'Mon–Sun: By Appointment & Event Schedule (Editable)',
   /**
    * Optional override for the hero circular thali image.
-   * Leave empty to use the bundled copyright-free public/images/royal-thali.webp.
+   * Leave empty to use the bundled public/images/amogh-thali.webp.
    */
   customThaliImage: '',
   googleMap: {

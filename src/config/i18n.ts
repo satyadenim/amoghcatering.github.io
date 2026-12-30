@@ -236,7 +236,7 @@ export const translations: Record<LanguageCode, TranslationStrings> = {
     },
     theme: {
       toLight: 'Switch to Light Lilac Mode',
-      toDark: 'Switch to Botanical Night Mode',
+      toDark: 'Switch to Obsidian Gold Mode',
       lightLabel: 'Light',
       darkLabel: 'Dark',
     },
