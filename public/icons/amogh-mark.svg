@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="amoghPetal" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7DEF6" />
+      <stop offset="50%" stop-color="#CBB8E8" />
+      <stop offset="100%" stop-color="#8B6FB8" />
+    </linearGradient>
+    <linearGradient id="amoghTeal" x1="20" y1="12" x2="108" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B7368" />
+      <stop offset="55%" stop-color="#1A4D46" />
+      <stop offset="100%" stop-color="#10342F" />
+    </linearGradient>
+    <linearGradient id="amoghPearl" x1="0" y1="0" x2="0" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EDE6F7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer soft botanical emblem tile -->
+  <rect x="6" y="6" width="116" height="116" rx="34" fill="url(#amoghTeal)" />
+  <rect x="11" y="11" width="106" height="106" rx="29" stroke="url(#amoghPetal)" stroke-opacity="0.7" stroke-width="1.8" />
+
+  <!-- Subtle 8-petal jasmine/lotus halo -->
+  <g transform="translate(64 64)" opacity="0.26">
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" />
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" transform="rotate(45)" />
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" transform="rotate(90)" />
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" transform="rotate(135)" />
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" transform="rotate(180)" />
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" transform="rotate(225)" />
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" transform="rotate(270)" />
+    <path d="M0 -44 C10 -30 10 -16 0 -6 C-10 -16 -10 -30 0 -44Z" fill="url(#amoghPetal)" transform="rotate(315)" />
+  </g>
+
+  <!-- Crown lotus bud above monogram -->
+  <path d="M64 22 C68 29 68 35 64 39 C60 35 60 29 64 22Z" fill="url(#amoghPetal)" />
+  <path d="M53 33 C58 31 61 34 63 39 C58 39 54 37 53 33Z" fill="url(#amoghPetal)" opacity="0.82" />
+  <path d="M75 33 C70 31 67 34 65 39 C70 39 74 37 75 33Z" fill="url(#amoghPetal)" opacity="0.82" />
+
+  <!-- Thin decorative arch ring -->
+  <circle cx="64" cy="66" r="36" stroke="url(#amoghPetal)" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="2.5 4" />
+
+  <!-- Refined AC serif monogram -->
+  <text
+    x="64"
+    y="80"
+    text-anchor="middle"
+    font-family="'Fraunces', Georgia, serif"
+    font-size="40"
+    font-weight="600"
+    letter-spacing="-2.5"
+    fill="url(#amoghPearl)"
+  >AC</text>
+
+  <!-- Bottom lotus flourish -->
+  <path d="M44 96 H58 M70 96 H84" stroke="url(#amoghPetal)" stroke-width="1.5" stroke-linecap="round" opacity="0.78" />
+  <circle cx="64" cy="96" r="2.8" fill="url(#amoghPetal)" />
+</svg>

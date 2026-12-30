@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2D7569" />
+      <stop offset="60%" stop-color="#1A4D46" />
+      <stop offset="100%" stop-color="#0F312C" />
+    </radialGradient>
+    <linearGradient id="lilacRing" x1="20" y1="20" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2ECFA" />
+      <stop offset="45%" stop-color="#CBB8E8" />
+      <stop offset="100%" stop-color="#8A6EB8" />
+    </linearGradient>
+    <linearGradient id="champagne" x1="60" y1="40" x2="180" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#EAE1F6" />
+      <stop offset="100%" stop-color="#D7C3F0" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="120" cy="120" r="112" fill="url(#glow)" />
+  <circle cx="120" cy="120" r="103" stroke="url(#lilacRing)" stroke-width="2.2" stroke-opacity="0.75" />
+  <circle cx="120" cy="120" r="92" stroke="url(#lilacRing)" stroke-width="1" stroke-opacity="0.38" stroke-dasharray="3 6" />
+
+  <!-- Subtle blooming jasmine petals -->
+  <g transform="translate(120 120)" opacity="0.22">
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" />
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" transform="rotate(45)" />
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" transform="rotate(90)" />
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" transform="rotate(135)" />
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" transform="rotate(180)" />
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" transform="rotate(225)" />
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" transform="rotate(270)" />
+    <path d="M0 -78 C18 -56 18 -32 0 -14 C-18 -32 -18 -56 0 -78Z" fill="url(#lilacRing)" transform="rotate(315)" />
+  </g>
+
+  <!-- Crown lotus -->
+  <path d="M120 44 C128 57 128 69 120 76 C112 69 112 57 120 44Z" fill="url(#lilacRing)" />
+  <path d="M98 63 C107 60 114 66 118 76 C108 75 100 71 98 63Z" fill="url(#lilacRing)" opacity="0.85" />
+  <path d="M142 63 C133 60 126 66 122 76 C132 75 140 71 142 63Z" fill="url(#lilacRing)" opacity="0.85" />
+
+  <!-- Monogram -->
+  <text
+    x="120"
+    y="148"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="76"
+    font-weight="600"
+    letter-spacing="-4"
+    fill="url(#champagne)"
+  >AC</text>
+
+  <!-- Signature wordmark -->
+  <text
+    x="120"
+    y="174"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="13"
+    font-weight="600"
+    letter-spacing="5"
+    fill="#DDD0F2"
+  >AMOGH</text>
+
+  <!-- Bottom diamond flourish -->
+  <path d="M84 191 H111 M129 191 H156" stroke="url(#lilacRing)" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
+  <path d="M120 185 L126 191 L120 197 L114 191 Z" fill="url(#lilacRing)" />
+</svg>
